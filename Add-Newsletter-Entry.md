@@ -1,4 +1,3 @@
-# Create New Newsletter Post
 By convention we store newsletter posts with the following path: _content/newsletter/posts/YYYY/compeclub-weekly-YYYY-MM-DD.md_. 
 
 To create a newsletter post, run the following command from the root of the repo:
