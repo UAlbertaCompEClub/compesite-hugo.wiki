@@ -84,3 +84,6 @@ Thanks for reading this week's edition of the CompE Club Newsletter.  If you hav
 ```
 
 The newsletter [archetype](https://gohugo.io/content-management/archetypes/) is located at _archetypes/newsletter.md_. Although it is entirely possible to create a new newsletter post by creating a new markdown file with the correct front matter in the appropriate directory, it is recommended to use _hugo new --kind newsletter content/newsletter/posts/YYYY/compeclub-weekly-YYYY-MM-DD.md_ to save time and prevent mistakes. 
+
+# Further Reading
+https://learn.netlify.com/en/cont/archetypes/
