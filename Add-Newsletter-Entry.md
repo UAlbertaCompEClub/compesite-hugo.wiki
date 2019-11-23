@@ -1,16 +1,16 @@
-By convention we store newsletter posts with the following path: _content/newsletter/posts/YYYY/compeclub-weekly-YYYY-MM-DD.md_. 
+By convention we store newsletter posts with the following path: _content/newsletter/posts/YYYY-MM-DD-compeclub-weekly.md_. 
 
 To create a newsletter post, run the following command from the root of the repo:
 
-`hugo new --kind newsletter content/newsletter/posts/YYYY/compeclub-weekly-YYYY-MM-DD.md`
+`hugo new --kind newsletter content/newsletter/posts/YYYY-MM-DD-compeclub-weekly.md`
 
 Make sure to replace YYYY with the year, MM with the month, and DD with the day.
 
 For example, say we want to create a new post on November 8, 2019. Run:
 
-`hugo new --kind newsletter content/newsletter/posts/2019/compeclub-weekly-2019-11-08.md`
+`hugo new --kind newsletter content/newsletter/posts/2019-11-08-compeclub-weekly.md`
 
-A new file _content/newsletter/posts/2019/compeclub-weekly-2019-11-08.md_ will be created and populated with sample content. Replace the sample content. 
+A new file _content/newsletter/posts/2019-11-08-compeclub-weekly.md_ will be created and populated with sample content. Replace the sample content with the contents of the newsletter for the week. 
 
 ```markdown
 +++
@@ -83,7 +83,7 @@ Remove unnecessary fields. Remove this comment as well.
 Thanks for reading this week's edition of the CompE Club Newsletter.  If you have any news or an event you want featured in future editions, contact us at <internal@compeclub.com>!  Be sure to stop by the CompE Club Room to grab a snack and say hi! Prices for most snacks have been slashed, so now is the time to buy. <33 
 ```
 
-The newsletter [archetype](https://gohugo.io/content-management/archetypes/) is located at _archetypes/newsletter.md_. Although it is entirely possible to create a new newsletter post by creating a new markdown file with the correct front matter in the appropriate directory, it is recommended to use _hugo new --kind newsletter content/newsletter/posts/YYYY/compeclub-weekly-YYYY-MM-DD.md_ to save time and prevent mistakes. 
+The newsletter [archetype](https://gohugo.io/content-management/archetypes/) is located at _archetypes/newsletter.md_. Although it is entirely possible to create a new newsletter post by creating a new markdown file with the correct front matter in the appropriate directory, it is recommended to use _hugo new --kind newsletter content/newsletter/posts/YYYY-MM-DD-compeclub-weekly.md_ to save time and prevent mistakes. 
 
 # Further Reading
 https://learn.netlify.com/en/cont/archetypes/
