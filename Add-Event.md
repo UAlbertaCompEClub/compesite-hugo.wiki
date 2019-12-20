@@ -1,5 +1,5 @@
 
-```
+```markdown
 +++
 fragment = "event"
 weight = 100
