@@ -1,3 +1,5 @@
+# Create a new event
+
 We store newsletter posts with the following path: _content/events/events/YYYY-MM-DD-event-name.md_.
 
 To create a new event, run the following command from the root of the repo:
