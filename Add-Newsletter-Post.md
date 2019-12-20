@@ -1,3 +1,5 @@
+# Creating a new post
+
 By convention we store newsletter posts with the following path: _content/newsletter/posts/YYYY-MM-DD-compeclub-weekly.md_. 
 
 To create a newsletter post, run the following command from the root of the repo:
@@ -84,6 +86,13 @@ Thanks for reading this week's edition of the CompE Club Newsletter.  If you hav
 ```
 
 The newsletter [archetype](https://gohugo.io/content-management/archetypes/) is located at _archetypes/newsletter.md_. Although it is entirely possible to create a new newsletter post by creating a new markdown file with the correct front matter in the appropriate directory, it is recommended to use _hugo new --kind newsletter content/newsletter/posts/YYYY-MM-DD-compeclub-weekly.md_ to save time and prevent mistakes. 
+
+# Linking event in a newsletter post
+When announcing an event (ex. CompE Week) in the newsletter, it can be useful to link the page for the event from our website. To do so, you can add something like this to the newsletter post markdown:
+
+`[Event Page]({{< ref "events/events/2020-01-06-compe-week-resume-workshop.md" >}})`
+
+[Hugo documentation on links and cross references](https://gohugo.io/content-management/cross-references/).
 
 # Further Reading
 https://learn.netlify.com/en/cont/archetypes/
