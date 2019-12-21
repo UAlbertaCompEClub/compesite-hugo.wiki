@@ -1,0 +1,1 @@
+We use the [fullcalendar](https://fullcalendar.io/docs) Javascript library in our site to display upcoming events on the homepage as well as the full event calendar on the event calendar page.
