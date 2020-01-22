@@ -12,7 +12,7 @@ For example, say we want to create a new event on December 19, 2019 for hacktime
 
 `hugo new --kind newsletter content/events/events/2019-12-19-hacktime.md`
 
-A new file _content/events/events/2019-12-19-hacktime.md_ will be created and populated with sample content. Replace the sample content with the contents of the newsletter for the week. Replace the sample content with the real contents. Make sure to change the fields **start** and **end** to the correct datetime of the start and end of the events as specified in [TOML date format](https://github.com/toml-lang/toml#offset-date-time). Note that the timezone for the date (-0700) is optional.
+A new file _content/events/events/2019-12-19-hacktime.md_ will be created and populated with sample content. Replace the sample content with the contents of the newsletter for the week. Replace the sample content with the real contents. Make sure to change the fields **start** and **end** to the correct datetime of the start and end of the events as specified in [TOML date format](https://github.com/toml-lang/toml#offset-date-time). Do not include timezone information, since the build server will assume MST.
 
 ```markdown
 +++
@@ -20,8 +20,8 @@ fragment = "event"
 weight = 100
 
 title = "EVENT TITLE"
-start = 2019-12-19T21:12:32-07:00 
-end = 2019-12-19T21:12:32-07:00
+start = 2019-12-19T21:12:32
+end = 2019-12-19T21:12:32
 +++
 
 **When**: INSERT DATE HERE 
