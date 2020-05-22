@@ -26,9 +26,9 @@ Afterwards, you must authorize the CompE Club website to access your GitHub acco
 
 ![netlify_cms_authorize](https://user-images.githubusercontent.com/15524738/82685445-720c3080-9c11-11ea-9462-9903d01ff641.png)
 
-Now, you should click `Event` on the sidebar to the right to get to the events list. You should see the events list. Make sure to sort by `Updated Date ^` in order to have newer results show up at the top.
+Now, you should click `Event` on the sidebar to the right to get to the events list. You should see the events list. Make sure to sort by `Title` (Descending) in order to have newer results show up at the top.
 
-![netlify_cms_events_list](https://user-images.githubusercontent.com/15524738/82685751-f8287700-9c11-11ea-869c-b7ae435f82de.png)
+![netlify_cms_events_list](https://user-images.githubusercontent.com/15524738/82689195-586de780-9c17-11ea-83cb-2fcf783bc38e.png)
 
 Now click the `New Event` button at the top. In this page, you'll see in the boxes on the right where you can change variables such as the title of the event, the start time of the event, and the end time of the event. These correspond to the front matter variables in Hugo. On the bottom right, there is a body section where you can add text describing the event. Once you're satisfied, click the `Save` at the top. This will create a draft of the event that you can review before you push.
 
